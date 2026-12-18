@@ -1,6 +1,6 @@
 # 场序 · 活动空间设计台
 
-SAIG 第 26 号作品。打开 [单文件应用](index.html) 的 Raw 下载，保存为 index.html 后用 Edge 或 Chrome 打开。内置虚构场地与示例单价，无需登录或安装依赖。
+[点击打开独立演示](https://saig26-venue.dependablesnapdragon64.chatgpt.site)　·　[下载完整源码及单文件应用](https://saig26-venue.dependablesnapdragon64.chatgpt.site/source.zip)
 
 ![市集效果示意](examples/market.png)
 
@@ -21,3 +21,4 @@ SAIG 第 26 号作品。打开 [单文件应用](index.html) 的 Raw 下载，�
 ## 源码
 
 使用 Node.js 24，在本目录运行 npm install、npm test、npm run build。生成的 index.html 可直接作为静态站点根文件。布局在 layout.cjs，点位及效果示意在 Drawing.tsx，编辑器在 Scene.tsx。依赖许可见 THIRD_PARTY_NOTICES.txt。
+
