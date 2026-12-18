@@ -1,0 +1,17 @@
+{
+  "name": "saig-26-venue-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test layout.test.cjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "lucide-react": "0.542.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
